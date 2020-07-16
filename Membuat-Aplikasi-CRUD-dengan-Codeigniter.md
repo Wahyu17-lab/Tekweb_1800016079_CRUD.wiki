@@ -25,3 +25,28 @@ Adapun Langkah – langkah membuat Aplikasi CRUD sebagai berikut :
 Dalam kode diatas terdapat tombol button tambah data , edit, delete dan juga logout, dimana pada setiap button telah diarahkan pada Controller user yang bila di klik  akan memanggil fungsi dari setiap button.
 
 5.	Kemudian membuat halaman tambah data pada folder views, kali ini saya beri nama tambah.php kemudian masukkan kode seperti dibawah ini :
+
+![5](https://user-images.githubusercontent.com/62318181/87682727-6456cf80-c7aa-11ea-8f7e-98c49d878ca5.JPG)
+
+Dalam kode diatas memuat atribut yaitu action="/user/save" method="POST" artinya ketika tobol save di tekan maka akan diarahkan ke Controller user dan memanggil fungsi save.
+
+
+6.	Setelah itu kita membuat halaman edit data pada folder views ,pada kali ini saya beri nama editdata.php . Lalu masukkan kode data seperti dibawah ini :
+
+![6](https://user-images.githubusercontent.com/62318181/87682851-894b4280-c7aa-11ea-9be5-0ba6f44f9277.JPG)
+
+7.	Kemudian membuat fungsi untuk menambah data pada model dan menghapus data pada model, lalu masukkan kode sperti dibawah ini :
+
+![7](https://user-images.githubusercontent.com/62318181/87683094-d6c7af80-c7aa-11ea-9a6d-490b3f428cf4.JPG)
+
+8.	Selanjutnya membuat fungsi untuk update data pada update_M, lalu tambahkan kode dibawah ini :
+
+![8](https://user-images.githubusercontent.com/62318181/87683082-d3342880-c7aa-11ea-8037-2380a2dca486.JPG)
+
+9.	Lalu kita buat fungsi tambah data dan delete pada Controller user, lalu tambahkan kode di bawah ini :
+
+![9](https://user-images.githubusercontent.com/62318181/87683086-d4fdec00-c7aa-11ea-80ed-3b71eb9cd5de.JPG)
+
+10.	Kemudian kita buat fungsi edit dan update pada Controller user, lalu tambahkan kode dibawah ini :
+
+![10](https://user-images.githubusercontent.com/62318181/87683091-d62f1900-c7aa-11ea-955e-f894d364334b.JPG)
