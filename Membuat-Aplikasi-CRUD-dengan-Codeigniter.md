@@ -50,3 +50,37 @@ Dalam kode diatas memuat atribut yaitu action="/user/save" method="POST" artinya
 10.	Kemudian kita buat fungsi edit dan update pada Controller user, lalu tambahkan kode dibawah ini :
 
 ![10](https://user-images.githubusercontent.com/62318181/87683091-d62f1900-c7aa-11ea-955e-f894d364334b.JPG)
+
+Berikut adalah tampilan aplikasi yang berhasil di buat :
+
+* Tampilan Login
+
+![11](https://user-images.githubusercontent.com/62318181/87684336-573ae000-c7ac-11ea-8a93-10a23ac9f94d.JPG)
+
+* Tampilan Halaman user_view ketika berhasil Login
+
+![12](https://user-images.githubusercontent.com/62318181/87684534-8f422300-c7ac-11ea-8142-6af67e41863f.JPG)
+
+* Tampilan ketika kita coba menambahkan data , dengan cara menekan tombol tambah data
+
+![13](https://user-images.githubusercontent.com/62318181/87684974-0f688880-c7ad-11ea-896c-2ce79474113a.JPG)
+
+* Tampilan halaman user ketika berhasil menambahkan data
+
+![14](https://user-images.githubusercontent.com/62318181/87685254-5f474f80-c7ad-11ea-9e29-58e223c932fe.JPG)
+
+* Tampilan ketika kita coba edit data, dengan cara menekan tombol edit 
+
+![15](https://user-images.githubusercontent.com/62318181/87685547-bb11d880-c7ad-11ea-9ad7-ef50a30167f4.JPG)
+
+* Tampilan berhasil edit, perhatikan pada email gallang sadewa yang berubah ketika berhasil di edit dari halaman sebelumnya
+
+![16](https://user-images.githubusercontent.com/62318181/87685828-06c48200-c7ae-11ea-85d4-460107f32420.JPG)
+
+* Tampilan ketika kita mencoba menghapus data , dengan cara tekan tombol delete
+
+![17](https://user-images.githubusercontent.com/62318181/87686260-80f50680-c7ae-11ea-8e1e-888638174e18.JPG)
+
+* Tampilan ketika data berhasil dihapus
+
+![12](https://user-images.githubusercontent.com/62318181/87684534-8f422300-c7ac-11ea-8142-6af67e41863f.JPG)
