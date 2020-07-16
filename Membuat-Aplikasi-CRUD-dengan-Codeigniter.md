@@ -13,3 +13,15 @@ Adapun Langkah – langkah membuat Aplikasi CRUD sebagai berikut :
 ![2](https://user-images.githubusercontent.com/62318181/87682042-94ea3980-c7a9-11ea-8159-ad385f8bb6e4.JPG)
 
 3.	Setelah itu kita buat controller untuk  menampilkan view nya , dengan nama user.php, lalu tambahkan kode berikut ini :
+
+![3](https://user-images.githubusercontent.com/62318181/87682267-d975d500-c7a9-11ea-86a3-fc65b122077e.JPG)
+
+4.	Lalu membuat halaman user view pada folder views , pada kali ini saya beri nama user_view lalu buat kode seperti berikut :
+
+![4a](https://user-images.githubusercontent.com/62318181/87682448-0924dd00-c7aa-11ea-8bfd-733a6b6ab5c3.JPG)
+
+![4b](https://user-images.githubusercontent.com/62318181/87682509-19d55300-c7aa-11ea-9704-ab90b3dad712.JPG)
+
+Dalam kode diatas terdapat tombol button tambah data , edit, delete dan juga logout, dimana pada setiap button telah diarahkan pada Controller user yang bila di klik  akan memanggil fungsi dari setiap button.
+
+5.	Kemudian membuat halaman tambah data pada folder views, kali ini saya beri nama tambah.php kemudian masukkan kode seperti dibawah ini :
